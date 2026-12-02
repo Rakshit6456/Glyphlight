@@ -62,8 +62,8 @@ export default function Home() {
               Six pieces, <em>each one made to be used.</em>
             </h2>
             <p>
-              Press <kbd>ASCII</kbd> under any video to watch it redrawn in characters, live, from its
-              own frames.
+              Press <kbd>Pixels</kbd> under any video to watch it redrawn as a grid of glowing dots, live,
+              from its own frames.
             </p>
           </div>
 
@@ -79,6 +79,7 @@ export default function Home() {
                     ratio={piece.media.ratio}
                     label={`${piece.name}, preview`}
                     invert={piece.media.invert}
+                    crisp={piece.media.crisp}
                   />
                 )}
               </div>

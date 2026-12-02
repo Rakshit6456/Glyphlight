@@ -20,7 +20,7 @@ Built with Next.js (App Router), plain JavaScript and plain CSS. No TypeScript, 
   | 05 | **Relief** | A poster maker for typeset maps of invented places, in five palettes. |
   | 06 | **Childhood Seasons** | The pixel-art year that started it all. |
 
-- **Video / ASCII toggle.** Under every video, one click redraws it live in characters from its own frames.
+- **Video / Pixels toggle.** Under every video, one click redraws it live as a grid of glowing dots, like the pixel art of Childhood Seasons.
 - **Relief gallery.** Switch between five palettes instantly.
 - **How it is made / Run it.** The shared engine, the four libraries (NumPy, pygame, Pillow, SciPy) and three commands to get started.
 
