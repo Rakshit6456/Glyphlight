@@ -1,0 +1,16 @@
+{
+  "name": "glyphlight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scenes made of code and light: a showcase of six Python visual pieces.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
