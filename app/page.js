@@ -37,12 +37,12 @@ export default function Home() {
           <div className="hero-copy">
             <p className="hero-tag">Scenes made of code and light.</p>
             <p className="hero-sub">
-              Six pieces drawn entirely in Python: a clock, a study room, a breathing guide, a music
-              visualiser, a poster maker and a pixel-art year. No image files. Every pixel is computed.
+              Nine pieces drawn entirely in Python: a clock, a study room, a breathing guide, a music
+              visualiser, a poster maker, a pixel-art year, a fireplace, a moon clock and a garden. No image files. Every pixel is computed.
             </p>
             <div className="hero-actions">
               <a href="#gallery" className="button primary">
-                See the six
+                See all nine
               </a>
               <a href="#run" className="button">
                 Run one
@@ -59,7 +59,7 @@ export default function Home() {
           <div className="section-head">
             <p className="eyebrow">The collection</p>
             <h2 id="gallery-title">
-              Six pieces, <em>each one made to be used.</em>
+              Nine pieces, <em>each one made to be used.</em>
             </h2>
             <p>
               Press <kbd>Pixels</kbd> under any video to watch it redrawn as a grid of glowing dots, live,

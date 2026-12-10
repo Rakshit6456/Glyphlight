@@ -19,7 +19,7 @@ export default function AsciiVideo({ src, poster, ratio, label, invert = false, 
     setReduced(window.matchMedia("(prefers-reduced-motion: reduce)").matches);
   }, []);
 
-  // Play only while the piece is on screen, so six videos never run at once.
+  // Play only while the piece is on screen, so the videos never all run at once.
   useEffect(() => {
     const video = videoRef.current;
     if (reduced) return;

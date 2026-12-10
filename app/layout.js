@@ -12,7 +12,7 @@ const serif = Instrument_Serif({
 
 const title = "Glyphlight: scenes made of code and light";
 const description =
-  "Six visual pieces drawn entirely in Python: a lake clock, a rainy study room, a breathing jellyfish, a music visualiser, topographic posters and a pixel-art year.";
+  "Nine visual pieces drawn entirely in Python: a lake clock, a rainy study room, a breathing jellyfish, a music visualiser, topographic posters, a pixel-art year, a fireplace, a moon clock and a focus garden.";
 
 export const metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
