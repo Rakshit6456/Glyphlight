@@ -59,3 +59,7 @@ npm start        # serve ./out locally
 ## About the Python pieces
 
 The pieces live in `../studio` and share one engine. The site only showcases them; the commands it shows (for example `python3 hours.py`) assume you have that folder.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

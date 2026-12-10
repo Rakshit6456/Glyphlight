@@ -2,7 +2,8 @@
   "name": "glyphlight",
   "version": "1.0.0",
   "private": true,
-  "description": "Scenes made of code and light: a showcase of six Python visual pieces.",
+  "description": "Scenes made of code and light: a showcase of nine Python visual pieces.",
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
